@@ -26,6 +26,7 @@ I'm particularly interested in Artificial Intelligence, FinTech, Robotics, Busin
 ## 🚀 Featured Projects
 
 ### 🤖 AI RoboMate — Intelligent Campus Navigation Robot
+https://github.com/Anjula-Tech/Anjula-Tech-AI-Robomate.git
 
 *Python · OpenCV · Node.js · JavaScript · HTML · CSS · Supabase · Kamibot Pi*
 
